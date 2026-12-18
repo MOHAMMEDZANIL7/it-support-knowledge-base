@@ -8,13 +8,13 @@ A personal knowledge base of common Tier 1 and Tier 2 issues, with step-by-step 
 
 | ID | Issue |
 |----|-------|
-| KB-001 | VPN not connecting |
-| KB-002 | No internet or DNS errors |
-| KB-003 | Printer shows offline |
-| KB-004 | Outlook not syncing |
-| KB-005 | Account locked out or forgotten password |
+| [KB-001](articles/KB-001-vpn-not-connecting.md) | VPN not connecting |
+| [KB-002](articles/KB-002-no-internet-dns.md) | No internet or DNS errors |
+| [KB-003](articles/KB-003-printer-offline.md) | Printer shows offline |
+| [KB-004](articles/KB-004-outlook-not-syncing.md) | Outlook not syncing |
+| [KB-005](articles/KB-005-account-lockout.md) | Account locked out or forgotten password |
 
-Each article includes symptoms, probable causes, diagnostic steps, fixes, and verification, plus a troubleshooting flow diagram.
+Each article includes symptoms, probable causes, diagnostic steps, fixes, and verification, plus a troubleshooting flow.
 
 ## Download
 
