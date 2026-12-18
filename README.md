@@ -18,4 +18,4 @@ Each article includes symptoms, probable causes, diagnostic steps, fixes, and ve
 
 ## Download
 
-[IT_Support_Knowledge_Base.pdf](IT_Support_Knowledge_Base.pdf)
+[IT Support Knowledge Base.pdf](IT%20Support%20Knowledge%20Base.pdf)
